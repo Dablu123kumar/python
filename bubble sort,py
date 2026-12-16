@@ -1,0 +1,8 @@
+x = [12,54,21,20,68,45,22,14,13,34,]
+for i in range(0,len(x)):
+    for j in range(0,len(x)-1):
+        if x[j]>x[j+1]:
+            c=x[j]
+            x[j]=x[i]
+            x[i]=c
+print(x)

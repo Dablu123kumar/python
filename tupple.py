@@ -1,0 +1,6 @@
+tuple1 =('ram','shyam','hari')
+print(tuple1)
+y = list(tuple1)
+y.append("gita")
+tuple1=tuple(y)
+print(tuple1)
